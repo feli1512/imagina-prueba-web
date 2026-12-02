@@ -20,7 +20,8 @@ navLinks.querySelectorAll("a").forEach((link) => {
 
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const topMargin = 90;
-  const bottomMargin = 60;
+  // Si está el botón flotante de WhatsApp, el globo termina su recorrido arriba de él.
+  const bottomMargin = document.querySelector(".wa-float") ? 150 : 60;
   let ticking = false;
 
   function updateBalloon() {
