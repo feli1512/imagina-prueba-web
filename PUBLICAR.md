@@ -108,6 +108,28 @@ ocultos con `hidden`, y aparecen todos juntos al desbloquear la tarjeta:
 </div>
 ```
 
+### Documento descargable sin suscripción
+
+Si el documento tiene que poder bajarse **sin** dejar el mail, no usar
+`resource-card` (esa clase activa el pedido de suscripción). Usar esta tarjeta,
+que linkea el PDF directo:
+
+```html
+<div class="download-card">
+  <div class="download-card-icon" aria-hidden="true">PDF</div>
+  <div>
+    <h3>Descargá la guía práctica</h3>
+    <p>Descripción corta de lo que trae el documento.</p>
+    <a class="btn-download" href="/recursos/nombre-del-archivo.pdf" download target="_blank" rel="noopener noreferrer">Descargar guía (PDF)</a>
+  </div>
+</div>
+```
+
+Ejemplo real: `articulos/content/consenso-tdah-2026.html`, que además usa
+`<div class="stat-row"><div class="stat"><strong>7-8%</strong><span>niñas y niños</span></div>...</div>`
+para mostrar cifras grandes en fila.
+
+
 ## 2. Agregar la entrada en data/articles.json
 
 Sumar un objeto nuevo al principio o al final del array, con el mismo `slug` que el
